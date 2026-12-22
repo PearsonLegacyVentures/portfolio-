@@ -760,7 +760,12 @@
       "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-11.webp"
     ],
     "videos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "Q2 Social handoff for the next SAA",
+        "url": "https://saa.club1600.org/q2-social-handoff.html"
+      }
+    ],
     "credit": "Club 1600 members, donors, volunteers and the Q2 Social committee",
     "placeholderWord": "SOCIAL",
     "imageCaptions": {
