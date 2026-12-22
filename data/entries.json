@@ -724,5 +724,58 @@
       "youth-leadership-five.webp": "With members of Dynamic Youth in Action",
       "youth-entrepreneurship-classroom.webp": "A youth participant during the entrepreneurship workshop"
     }
+  },
+  {
+    "id": "2026-q2-christmas-social",
+    "date": "2026-12-18",
+    "month": "2026-12",
+    "category": "Member Fellowship",
+    "collection": "Social & Fellowship",
+    "type": "event",
+    "chapterLabel": "Q2 CHRISTMAS SOCIAL",
+    "title": "Winter in Paradise: Q2 Christmas Social",
+    "role": "Coordinated & supported",
+    "status": "completed",
+    "featured": false,
+    "summary": "Club 1600 closed out the first half of the Toastmasters year with Winter in Paradise, its Q2 Christmas Social.",
+    "impact": "Members supported the evening through donations, setup, bar shifts and attendance. This photo record captures the volunteers, music and fellowship that brought the night together.",
+    "highlights": [
+      "Coordinated donor outreach and pickups",
+      "Organized event supplies, rentals and bar shifts",
+      "Documented the evening and the volunteers behind it"
+    ],
+    "metrics": [],
+    "images": [
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-05.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-12.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-09.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-01.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-06.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-04.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-02.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-03.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-07.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-08.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-10.webp",
+      "https://raw.githubusercontent.com/PearsonLegacyVentures/portfolio-/main/assets/portfolio/2026-q2-social-11.webp"
+    ],
+    "videos": [],
+    "links": [],
+    "credit": "Club 1600 members, donors, volunteers and the Q2 Social committee",
+    "placeholderWord": "SOCIAL",
+    "imageCaptions": {
+      "2026-q2-social-05.webp": "Members and guests at Winter in Paradise",
+      "2026-q2-social-12.webp": "Volunteers with the evening’s bar setup",
+      "2026-q2-social-09.webp": "Music from the DJ booth",
+      "2026-q2-social-01.webp": "Volunteers serving at the outdoor bar",
+      "2026-q2-social-06.webp": "The volunteer bar crew in action",
+      "2026-q2-social-04.webp": "The bar station beneath the palms",
+      "2026-q2-social-02.webp": "A volunteer taking an order at the bar",
+      "2026-q2-social-03.webp": "A drink being prepared at the bar",
+      "2026-q2-social-07.webp": "A volunteer serving guests during the social",
+      "2026-q2-social-08.webp": "Members sharing a moment across the bar",
+      "2026-q2-social-10.webp": "A drink poured during the evening",
+      "2026-q2-social-11.webp": "A moment at the cigar station"
+    }
   }
 ]
